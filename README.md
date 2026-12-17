@@ -1,5 +1,7 @@
 # rabbit-metabolic-networks
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25341482.svg)](https://doi.org/10.5281/zenodo.25341482)
+
 Data and code for the article
 
 > Zabaleta-Ortega Á, Guzmán-Vargas L, Mas-Oliva J, Santillán M, Gutiérrez-Vidal R.
@@ -48,6 +50,8 @@ Results (CSV) are written to `Code/outputs/results/` and figures (PNG) to
 ## Citation
 
 If you use the data or the code, please cite the article (see [`CITATION.cff`](CITATION.cff)).
+The data and code are archived in Zenodo: https://doi.org/10.5281/zenodo.25341482 (this DOI always resolves to the
+latest version; each release also has its own version DOI, listed on the Zenodo page).
 
 ## Contact
 

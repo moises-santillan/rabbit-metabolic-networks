@@ -4,6 +4,11 @@ title: "rabbit-metabolic-networks: data and code for 'From Cohesion to Disruptio
 type: software
 license: MIT
 repository-code: "https://github.com/moises-santillan/rabbit-metabolic-networks"
+doi: "10.5281/zenodo.25341482"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25341482"
+    description: "Zenodo archive (all versions)"
 authors:
   - family-names: "Zabaleta-Ortega"
     given-names: "Álvaro"
