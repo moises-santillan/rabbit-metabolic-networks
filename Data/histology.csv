@@ -1,0 +1,16 @@
+Rabbit_ID,Group,Atherosclerosis_60d,Steatosis_60d,Inflammation_60d,Ballooning_60d,Fibrosis_60d
+32,Control,0,0,0,0,0
+37,Control,0,0,0,0,0
+39,Control,0,0,0,0,0
+41,Control,0,0,0,0,0
+1,Control,0,0,0,0,0
+6,Control,0,,,,
+11,Control,,0,0,0,0
+18,Control,0,0,0,0,0
+33,HFD+C,2,2,1,2,3
+34,HFD+C,2,2,1,2,3
+42,HFD+C,3,2,1,2,2
+43,HFD+C,3,1,1,1,2
+2,HFD+C,2,3,0,2,1
+8,HFD+C,2,3,1,2,3
+10,HFD+C,,3,1,2,3

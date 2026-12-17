@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use these data or this code, please cite the article."
+title: "rabbit-metabolic-networks: data and code for 'From Cohesion to Disruption'"
+type: software
+license: MIT
+repository-code: "https://github.com/moises-santillan/rabbit-metabolic-networks"
+authors:
+  - family-names: "Zabaleta-Ortega"
+    given-names: "Álvaro"
+    affiliation: "UPIITA, Instituto Politécnico Nacional"
+  - family-names: "Guzmán-Vargas"
+    given-names: "Lev"
+    affiliation: "UPIITA, Instituto Politécnico Nacional"
+  - family-names: "Mas-Oliva"
+    given-names: "Jaime"
+    affiliation: "Instituto de Fisiología Celular, Universidad Nacional Autónoma de México"
+  - family-names: "Santillán"
+    given-names: "Moisés"
+    affiliation: "CINVESTAV Unidad Monterrey"
+  - family-names: "Gutiérrez-Vidal"
+    given-names: "Roxana"
+    affiliation: "CINVESTAV Unidad Monterrey"
+keywords:
+  - network physiology
+  - multiplex networks
+  - metabolic dysregulation
+  - high-fat diet
+preferred-citation:
+  type: article
+  title: "From Cohesion to Disruption: A Network-Based Characterization of High-Fat Diet-Induced Metabolic Dysregulation"
+  status: submitted
+  authors:
+    - family-names: "Zabaleta-Ortega"
+      given-names: "Álvaro"
+    - family-names: "Guzmán-Vargas"
+      given-names: "Lev"
+    - family-names: "Mas-Oliva"
+      given-names: "Jaime"
+    - family-names: "Santillán"
+      given-names: "Moisés"
+    - family-names: "Gutiérrez-Vidal"
+      given-names: "Roxana"
